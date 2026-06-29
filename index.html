@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title id="meta-title">Cargando…</title>
+  <meta name="description" id="meta-desc" content="" />
+  <meta name="keywords"    id="meta-keys" content="" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="config.js"></script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav__inner container">
+      <span class="nav__logo" id="nav-logo"></span>
+      <nav class="nav__links">
+        <a href="#servicios">Servicios</a>
+        <a href="#resenas">Opiniones</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn--nav" id="nav-tel" href="#">Llamar ahora</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__inner container">
+      <p class="hero__badge" id="hero-ciudad"></p>
+      <h1 class="hero__title" id="hero-title"></h1>
+      <p class="hero__sub"   id="hero-sub"></p>
+      <div class="hero__ctas">
+        <a class="btn btn--primary" id="hero-tel"      href="#">📞 Llamar ahora</a>
+        <a class="btn btn--wa"      id="hero-wa"       href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
+        <a class="btn btn--ghost"   href="#servicios">Ver servicios</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section class="section servicios" id="servicios">
+    <div class="container">
+      <h2 class="section__title">¿Qué hacemos?</h2>
+      <div class="servicios__grid" id="servicios-grid"></div>
+    </div>
+  </section>
+
+  <!-- POR QUE ELEGIRNOS -->
+  <section class="section porque">
+    <div class="container porque__inner">
+      <div class="porque__texto">
+        <h2 class="section__title left">¿Por qué elegirnos?</h2>
+        <ul class="porque__lista" id="porque-lista">
+          <li>✅ Respuesta en menos de 1 hora</li>
+          <li>✅ Presupuesto gratis sin compromiso</li>
+          <li>✅ Más de 15 años de experiencia</li>
+          <li>✅ Trabajo limpio con garantía</li>
+          <li>✅ Precios justos y transparentes</li>
+        </ul>
+        <a class="btn btn--primary" id="porque-tel" href="#">Pedir presupuesto gratis</a>
+      </div>
+      <div class="porque__img">
+        <div class="porque__placeholder" id="porque-icon">🔧</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESEÑAS -->
+  <section class="section resenas" id="resenas">
+    <div class="container">
+      <h2 class="section__title">Lo que dicen nuestros clientes</h2>
+      <div class="resenas__grid" id="resenas-grid"></div>
+    </div>
+  </section>
+
+  <!-- CONTACTO / CTA -->
+  <section class="section contacto" id="contacto">
+    <div class="container contacto__inner">
+      <h2 class="contacto__title" id="contacto-title"></h2>
+      <p  class="contacto__sub"   id="contacto-sub"></p>
+      <div class="contacto__bts">
+        <a class="btn btn--primary btn--xl" id="contacto-tel" href="#">📞 Llamar ahora</a>
+        <a class="btn btn--wa      btn--xl" id="contacto-wa"  href="#" target="_blank" rel="noopener">💬 WhatsApp</a>
+      </div>
+      <p class="contacto__email" id="contacto-email"></p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span id="footer-nombre"></span>
+      <span id="footer-ciudad"></span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
